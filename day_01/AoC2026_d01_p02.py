@@ -1,9 +1,5 @@
 from collections import Counter
 
-common01 = 0
-common02 = 0
-common03 = 0
-
 all_numbers = []
 
 FILE = 'puzzle_input.txt'
